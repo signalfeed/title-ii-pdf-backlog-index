@@ -25,10 +25,17 @@ States with the most PDFs analyzed:
 | Q816 | 7 | 389 | 42.4% |
 | Colorado | 8 | 361 | 17.4% |
 
+## Counties and public universities (added 2026-11-20)
+
+- **Counties of 50,000+:** 426 of 871 measured; 19,831 PDFs analyzed; **45.1% untagged**, 19.7% scanned; 10 of 1,276 passed veraPDF PDF/UA-1. State totals: `data/county-state-rollup.csv`. Page: https://signalfeed.dev/title-ii-pdf-backlog-counties.html
+- **Public 4-year universities (5,000+ students, IPEDS 2024):** 251 of 501 measured (main websites only); 12,556 PDFs; **26.7% untagged**, 4.5% scanned; 9 of 752 passed. State totals: `data/university-state-rollup.csv`. Page: https://signalfeed.dev/title-ii-pdf-backlog-universities.html
+- **New documents:** of sampled PDFs last modified in 2025 or 2026, 29.1% (cities), 32.7% (counties) and 19.7% (universities) were untagged.
+
 ## Files
 
 - `data/state-rollup.csv`: measured cities, PDFs analyzed, % untagged and estimated pages failing basic checks, per state
-- `data/national-summary.json`: national aggregates
+- `data/national-summary.json`: national aggregates (cities)
+- `data/county-state-rollup.csv`, `data/university-state-rollup.csv`: the same rollups for counties and universities
 
 ## Method
 
