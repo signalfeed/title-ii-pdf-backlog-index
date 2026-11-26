@@ -31,6 +31,13 @@ States with the most PDFs analyzed:
 - **Public 4-year universities (5,000+ students, IPEDS 2024):** 251 of 501 measured (main websites only); 12,556 PDFs; **26.7% untagged**, 4.5% scanned; 9 of 752 passed. State totals: `data/university-state-rollup.csv`. Page: https://signalfeed.dev/title-ii-pdf-backlog-universities.html
 - **New documents:** of sampled PDFs last modified in 2025 or 2026, 29.1% (cities), 32.7% (counties) and 19.7% (universities) were untagged.
 
+## State government and special districts (added 2026-11-26)
+
+- **State government sites** (.gov domains registered to states and territories in CISA's public .gov registry; 682 sites, 279 measured): 37.7% of 14,337 sampled PDFs untagged, 9.5% scanned, 3 of 835 passed veraPDF PDF/UA-1. Compliance date April 26, 2027. State rollup: `data/state-government-state-rollup.csv`.
+- **Special districts** (transit, water, fire, park, library and similar; 873 sites, 481 measured): 40.0% of 24,680 sampled PDFs untagged, 19.0% scanned, 2 of 1,439 passed veraPDF PDF/UA-1. Compliance date April 26, 2028. State rollup: `data/special-district-state-rollup.csv`.
+
+All five editions on one page: https://signalfeed.dev/title-ii-pdf-findings.html
+
 ## Files
 
 - `data/state-rollup.csv`: measured cities, PDFs analyzed, % untagged and estimated pages failing basic checks, per state
