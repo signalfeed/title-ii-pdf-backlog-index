@@ -47,7 +47,7 @@ All five editions on one page: https://signalfeed.dev/title-ii-pdf-findings.html
 ## Method
 
 - **Targets:** US incorporated places with 50,000+ residents and an official website (P856) in Wikidata.
-- **Crawler:** obeys robots.txt and crawl delays, at most 1 request per second per host, honest user agent (`SignalFeedReadinessBot/1.0`), never logs in, and stops at any bot challenge. It reads up to 150 pages plus sitemaps, then samples up to 60 PDFs per city.
+- **Crawler:** obeys robots.txt and crawl delays, at most 1 request per second per host (correction, Nov 27, 2026: crawl delays were capped at 10 seconds until then, affecting 53 of about 3,600 sites; the crawler now honors the full delay or skips the site), honest user agent (`SignalFeedReadinessBot/1.0`), never logs in, and stops at any bot challenge. It reads up to 150 pages plus sitemaps, then samples up to 60 PDFs per city.
 - **Checks per PDF (PyMuPDF):** structure tree (tagged or not), document language, title, scanned/image-only pages, page count and modification date. A few files per city also get veraPDF PDF/UA-1 validation.
 - **Estimates:** failing sampled pages are scaled to all PDF links found. A few very long documents can inflate a city's estimate. Cities that keep documents on other systems are undercounted.
 
