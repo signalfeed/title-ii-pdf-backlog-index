@@ -1,11 +1,11 @@
 {
- "generated": "2026-11-19",
+ "generated": "2026-11-26",
  "cities_targeted": 657,
- "cities_measured": 253,
- "cities_blocked_or_error": 123,
- "pdfs_analyzed": 11839,
- "pct_untagged": 39.5,
- "pct_scanned": 14.2,
- "vera_tested": 758,
- "vera_passed": 6
+ "cities_measured": 303,
+ "cities_blocked_or_error": 125,
+ "pdfs_analyzed": 13721,
+ "pct_untagged": 40.0,
+ "pct_scanned": 14.1,
+ "vera_tested": 907,
+ "vera_passed": 2
 }

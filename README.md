@@ -2,28 +2,28 @@
 
 Automated measurements of PDF accessibility on the public websites of US cities with 50,000+ residents, ahead of their **April 26, 2027** ADA Title II compliance date (28 CFR part 35, subpart H: WCAG 2.1 Level AA, subject to the rule's exceptions).
 
-Data as of 2026-11-19. Full write-up: https://signalfeed.dev/title-ii-pdf-backlog-index.html
+Data as of 2026-11-26 (re-crawled with an improved crawler that follows document-viewer links). Full write-up: https://signalfeed.dev/title-ii-pdf-backlog-index.html
 
 ## Findings
 
-- 253 of 657 targeted cities had a usable sample (20+ PDFs). The rest blocked automated visitors, host documents elsewhere, or had too few PDFs. They are reported as "insufficient sample", never as clean.
-- 11,839 PDFs analyzed: **39.5% untagged** (no structure for screen readers), **14.2% scanned** image-only.
-- **6 of 758** sampled PDFs passed veraPDF PDF/UA-1 validation.
+- 303 of 657 targeted cities had a usable sample (20+ PDFs). The rest blocked automated visitors, host documents elsewhere, or had too few PDFs. They are reported as "insufficient sample", never as clean.
+- 13,721 PDFs analyzed: **40.0% untagged** (no structure for screen readers), **14.1% scanned** image-only.
+- **2 of 907** sampled PDFs passed veraPDF PDF/UA-1 validation.
 
 States with the most PDFs analyzed:
 
 | State | Cities measured | PDFs analyzed | Untagged |
 |---|---|---|---|
-| Florida | 31 | 1,466 | 27.2% |
-| California | 25 | 1,188 | 41.8% |
-| Texas | 25 | 1,113 | 47.7% |
-| New York | 13 | 649 | 51.0% |
-| Michigan | 13 | 625 | 47.2% |
-| Washington | 11 | 596 | 35.2% |
-| Massachusetts | 11 | 445 | 49.2% |
-| North Carolina | 8 | 392 | 29.1% |
-| Q816 | 7 | 389 | 42.4% |
-| Colorado | 8 | 361 | 17.4% |
+| Florida | 36 | 1,662 | 27.5% |
+| California | 33 | 1,435 | 39.6% |
+| Texas | 31 | 1,367 | 49.3% |
+| Michigan | 15 | 737 | 46.1% |
+| New York | 15 | 722 | 47.8% |
+| Washington | 14 | 682 | 36.2% |
+| Massachusetts | 14 | 564 | 51.6% |
+| North Carolina | 9 | 420 | 32.8% |
+| Arizona | 7 | 387 | 42.1% |
+| Connecticut | 10 | 383 | 35.2% |
 
 ## Counties and public universities (added 2026-11-20)
 
